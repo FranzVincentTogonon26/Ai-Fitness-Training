@@ -1,6 +1,11 @@
+
+import { SignInButton } from '@clerk/nextjs'
+
 const Homepage = () => {
   return (
-    <div>Homepage</div>
+    <div className="">
+      
+    </div>
   )
 }
 
